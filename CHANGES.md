@@ -3,7 +3,7 @@
 Here you can see the full list of changes between each Flask-PostgreSQL-Audit
 release.
 
-## Unreleased
+## 1.5.1 (2026-12-28)
 
 -   Document that `DISCARD ALL` in `AUTOCOMMIT` mode needs psycopg 3.3.5 or newer, or connections without prepared statements. The minimum version of psycopg stays the same (#209).
 -   Raise the error if switching auditing off or on for a `disable()` block makes the transaction fail, for example because the statement is canceled. Before, it was ignored, and PostgreSQL silently rolled the transaction back at the commit (#199).
